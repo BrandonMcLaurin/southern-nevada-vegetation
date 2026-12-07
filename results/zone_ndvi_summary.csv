@@ -1,0 +1,13 @@
+name,type,valid_cells,mean_ndvi,pct_dense
+Mount Charleston,natural area,3485,0.378,40.803
+Summerlin,community,3487,0.179,4.990
+Red Rock Canyon,natural area,3485,0.166,0.057
+Overton,community,3484,0.166,5.339
+Mesquite,community,1328,0.151,4.066
+Moapa,community,3481,0.142,2.298
+Boulder City,community,3481,0.128,3.821
+Henderson,community,3486,0.118,1.520
+North Las Vegas,community,3487,0.110,5.105
+Las Vegas (Downtown),community,3489,0.109,1.204
+Indian Springs,community,3488,0.101,0.602
+Lake Mead (Boulder Basin),natural area,3491,-0.648,0.000
